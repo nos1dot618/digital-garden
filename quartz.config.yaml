@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Site settings. Anything not set here comes from quartz.config.default.yaml.
+extends: default
+configuration:
+  pageTitle: Digital Garden
+  analytics: null
+  baseUrl: digital-garden.9th.fun
+plugins:
+  # Writes a CNAME file from baseUrl. Turn back on once baseUrl is a real custom domain.
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: null
+        Discord Community: null
